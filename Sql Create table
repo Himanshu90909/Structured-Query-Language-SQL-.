@@ -1,0 +1,15 @@
+create table customer(
+    customerID INT PRIMARY KEY,
+    FirstName VARCHAR(50),
+    LastName VARCHAR(50),
+    Country VARCHAR(50),
+    Age INT CHECK(Age >= 0 AND Age <= 99),
+    Phone int(10)
+);
+
+Insert into customer(customerID, FirstName, LastName, Country, Age, Phone)
+Values (1, 'Luca','Bianchi','italy',23, 'xxxxxxxxxx'),
+(2, 'Aiko','Tanaka','Japan',21, 'xxxxxxxxxx'),
+(3, 'Carlos','Gomez','Spain',24, 'xxxxxxxxxx'),
+(4, 'Sofia', 'Muller', 'Germany', 22, 'xxxxxxxxxx'),
+(5, 'Ethan', 'Johnson', 'USA',25, 'xxxxxxxxxx');
